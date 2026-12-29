@@ -2,19 +2,21 @@
   <img src="./docs/assets/hero-banner.png" alt="MuseIsle — Muse・Hark・Hey Momo 対応アンチ連鎖 BAN マルチアカウントデスクトップワークステーション" width="100%" />
 </p>
 
-<h1 align="center">MuseIsle</h1>
+<h1 align="center">MuseIsle Pro</h1>
 
 <p align="center">
   <a href="./README.md">English</a> | <a href="./README.zh-CN.md">简体中文</a> | <strong>日本語</strong>
 </p>
 
-> 軽量・連鎖 BAN（アカウント紐付け）対策を備えたマルチアカウント Electron デスクトップワークステーション。**Meta Muse** のチーム連携＆独立分離を中核に、**Hark** および **Hey Momo** の独立マルチアカウント運用にも対応。純粋なディスパッチ型 Orchestrator、マルチアカウント・グループルーム、ローカル Markdown メモリ＆日記、`standalone` 独立モード、Claude Code / Codex 向けローカルデュアルモード MCP サーバーを内蔵しています。
+> **二次開発（派生プロジェクト）について**：本プロジェクトはオープンソースプロジェクト [**Yu-jq/museisle**](https://github.com/Yu-jq/museisle)（MIT License）をベースに二次開発・拡張したものです。原著作者 [@Yu-jq](https://github.com/Yu-jq) 氏に深く感謝申し上げます。
+>
+> 軽量・連鎖 BAN（アカウント紐付け）対策を備えたマルチアカウント Electron デスクトップワークステーション。**Meta Muse** のチーム連携＆独立分離を中核に、**Hark** および **Hey Momo** の独立マルチアカウント運用にも対応。原版をベースに、内蔵 Mihomo コア、Clash / URI / OpenVPN サブスクリプション解析、Instagram 送中（CN 判定）検出、マルチプロキシプール＆自動フェイルオーバー＆ホスト TUN バイパス、Electron 45・拡張 CDP デバイスフィンガープリント、デフォルト拒否の Web 権限ガードとアカウント別マイク許可、および全体的なモジュール再構成を追加しています。
 
 ---
 
 ## 概要と設計思想
 
-**MuseIsle** は **Meta Muse (`https://muse.ai`)** のマルチアカウント連携を中心に据えつつ、同じ Fail-Closed（障害時遮断）隔離サンドボックスを **Hark (`https://app.hark.com/`)** と **Hey Momo (`https://hey-momo.com/app`)** の独立マルチアカウント運用にも提供します。非公開プロトコルのリバースエンジニアリングやサードパーティ製クローン UI を作るのではなく、Electron ネイティブの `WebContentsView` 上で各プラットフォームの公式 Web アプリをそのまま描画します。
+**MuseIsle Pro** は [Yu-jq/museisle](https://github.com/Yu-jq/museisle) をベースに二次開発されたデスクトップワークスペースであり、**Meta Muse (`https://muse.ai`)** のマルチアカウント連携を中心に据えつつ、同じ Fail-Closed（障害時遮断）隔離サンドボックスを **Hark (`https://app.hark.com/`)** と **Hey Momo (`https://hey-momo.com/app`)** の独立マルチアカウント運用にも提供します。非公開プロトコルのリバースエンジニアリングやサードパーティ製クローン UI を作るのではなく、Electron ネイティブの `WebContentsView` 上で各プラットフォームの公式 Web アプリをそのまま描画します。
 
 - **マルチプラットフォーム共通の隔離基盤**：Muse・Hark・Hey Momo の全アカウントで、専用セッションパーティション、プロキシブリッジ、内蔵コア＆TUN バイパス、CDP フィンガープリント、権限ガードを共通利用。
 - **Muse 特化の連携機能**：Orchestrator・グループルーム・ローカルメモリ・MCP は Muse の `team` アカウントのみが対象。Hark と Hey Momo は常に独立空間（`standalone`）として動作します。
@@ -217,6 +219,7 @@ museisle/
 
 ---
 
-## ライセンス
+## ライセンスと謝辞
 
-MIT
+- ライセンス：[MIT License](./LICENSE)
+- 原プロジェクトへの謝辞：本プロジェクトは [@Yu-jq](https://github.com/Yu-jq) 氏による [Yu-jq/museisle](https://github.com/Yu-jq/museisle)（MIT License）をベースに二次開発しています。

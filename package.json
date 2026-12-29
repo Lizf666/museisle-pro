@@ -2,12 +2,12 @@
   "name": "museisle",
   "version": "0.3.0",
   "private": true,
-  "description": "MuseIsle — Muse-only, anti-chain-ban multi-account isolated desktop workstation",
-  "author": "MuseIsle Contributors <noreply@github.com>",
-  "homepage": "https://github.com/Lizf666/museisle",
+  "description": "MuseIsle Pro — Anti-chain-ban multi-account isolated desktop workstation for Meta Muse, Hark, and Hey Momo (derivative of Yu-jq/museisle)",
+  "author": "MuseIsle Pro Contributors <noreply@github.com>",
+  "homepage": "https://github.com/Lizf666/museisle-pro",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Lizf666/museisle.git"
+    "url": "https://github.com/Lizf666/museisle-pro.git"
   },
   "main": "./out/main/index.js",
   "license": "MIT",

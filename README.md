@@ -2,19 +2,21 @@
   <img src="./docs/assets/hero-banner.png" alt="MuseIsle — Anti-Chain-Ban Multi-Account Desktop Workstation for Muse, Hark & Hey Momo" width="100%" />
 </p>
 
-<h1 align="center">MuseIsle</h1>
+<h1 align="center">MuseIsle Pro</h1>
 
 <p align="center">
   <strong>English</strong> | <a href="./README.zh-CN.md">简体中文</a> | <a href="./README.ja.md">日本語</a>
 </p>
 
-> A lightweight, anti-chain-ban multi-account Electron desktop workstation built around **Meta Muse** team collaboration and standalone isolation, with full isolated multi-account support for **Hark** and **Hey Momo**, plus built-in Orchestrator dispatch, collaboration rooms, local Markdown memory, and a local MCP server for Claude Code & Codex.
+> **Derivative / Secondary Development Notice**: This project is independently extended from [**Yu-jq/museisle**](https://github.com/Yu-jq/museisle) under the MIT License. Full credit and thanks to the original author [@Yu-jq](https://github.com/Yu-jq).
+>
+> A lightweight, anti-chain-ban multi-account Electron desktop workstation built around **Meta Muse** team collaboration and standalone isolation, with full isolated multi-account support for **Hark** and **Hey Momo**. Beyond the upstream base, MuseIsle Pro adds a built-in Mihomo proxy core, Clash/URI/OpenVPN subscription parsing, Instagram CN-leak detection, multi-proxy pools with auto-failover and host TUN bypass, Electron 45 with an expanded CDP device fingerprint library, default-deny web permissions with per-account microphone prompts, and modular architecture refactoring.
 
 ---
 
 ## Overview & Philosophy
 
-**MuseIsle** centers on **Meta Muse (`https://muse.ai`)** multi-account collaboration while extending the exact same fail-closed isolation sandbox to standalone multi-account browsing on **Hark (`https://app.hark.com/`)** and **Hey Momo (`https://hey-momo.com/app`)**. Instead of reverse-engineering private web protocols or maintaining brittle third-party UI clones, MuseIsle renders each platform's official web application directly inside native Electron `WebContentsView` instances with strict main-process isolation boundaries.
+**MuseIsle Pro** builds on [Yu-jq/museisle](https://github.com/Yu-jq/museisle), centering on **Meta Muse (`https://muse.ai`)** multi-account collaboration while extending the exact same fail-closed isolation sandbox to standalone multi-account browsing on **Hark (`https://app.hark.com/`)** and **Hey Momo (`https://hey-momo.com/app`)**. Instead of reverse-engineering private web protocols or maintaining brittle third-party UI clones, it renders each platform's official web application directly inside native Electron `WebContentsView` instances with strict main-process isolation boundaries.
 
 - **Unified Anti-Chain-Ban Foundation**: Muse, Hark, and Hey Momo share the same isolated session partitions, per-account proxy bridges, built-in core & TUN bypass, frozen CDP device fingerprints, and permission guards.
 - **Muse-Focused Collaboration**: Orchestrator, Rooms, local Markdown memory, and MCP serve only Muse `team` accounts; Hark and Hey Momo always run as air-gapped `standalone` accounts.
@@ -217,9 +219,10 @@ museisle/
 
 ---
 
-## License
+## License & Credits
 
-MIT
+- License: [MIT License](./LICENSE)
+- Upstream Credit: Derived from [Yu-jq/museisle](https://github.com/Yu-jq/museisle) by [@Yu-jq](https://github.com/Yu-jq) (MIT License).
 
 ---
 

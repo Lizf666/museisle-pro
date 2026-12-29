@@ -2,19 +2,21 @@
   <img src="./docs/assets/hero-banner.png" alt="MuseIsle — 防连坐多账号桌面工作站（支持 Muse、Hark 与 Hey Momo）" width="100%" />
 </p>
 
-<h1 align="center">MuseIsle</h1>
+<h1 align="center">MuseIsle Pro</h1>
 
 <p align="center">
   <a href="./README.md">English</a> | <strong>简体中文</strong> | <a href="./README.ja.md">日本語</a>
 </p>
 
-> 轻量级、防连坐多账号 Electron 桌面工作站：完整支持 **Meta Muse** 协作团队与独立隔离，同时支持 **Hark** 与 **Hey Momo** 独立多开；内置纯调度型编排器（Orchestrator）、多账号群聊室、本地 Markdown 记忆与日记、硬隔离 `standalone` 独立空间，以及面向 Claude Code 与 Codex 的本地双模 MCP 服务器。
+> 本项目基于开源项目 [**Yu-jq/museisle**](https://github.com/Yu-jq/museisle)（MIT License）进行二次开发与深度扩展，特此向原作者 [@Yu-jq](https://github.com/Yu-jq) 致谢。
+>
+> 轻量级、防连坐多账号 Electron 桌面工作站：完整支持 **Meta Muse** 协作团队与独立隔离，同时支持 **Hark** 与 **Hey Momo** 独立多开；在原版基础上新增内置 Mihomo 代理核心、Clash/URI/OpenVPN 订阅解析、Instagram 送中检测、多代理池与自动故障切换、宿主机 TUN 绕过、Electron 45 与扩展设备指纹库、默认拒绝网页权限与按账号麦克风授权，以及全仓模块化重构。
 
 ---
 
 ## 项目概述与设计理念
 
-**MuseIsle** 以 **Meta Muse (`https://muse.ai`)** 的多账号协同工作流为核心，同时将同一套防连坐隔离沙箱扩展至 **Hark (`https://app.hark.com/`)** 与 **Hey Momo (`https://hey-momo.com/app`)** 的多账号独立运行场景。与逆向私有协议或魔改第三方壳子的方案不同，MuseIsle 直接在 Electron 原生 `WebContentsView` 中渲染各平台官方网页，并在主进程层为每个账号构建严格、Fail-Closed（故障即阻断）的隔离边界。
+**MuseIsle Pro** 基于 [Yu-jq/museisle](https://github.com/Yu-jq/museisle) 二次开发，以 **Meta Muse (`https://muse.ai`)** 的多账号协同工作流为核心，同时将同一套防连坐隔离沙箱扩展至 **Hark (`https://app.hark.com/`)** 与 **Hey Momo (`https://hey-momo.com/app`)** 的多账号独立运行场景。与逆向私有协议或魔改第三方壳子的方案不同，应用直接在 Electron 原生 `WebContentsView` 中渲染各平台官方网页，并在主进程层为每个账号构建严格、Fail-Closed（故障即阻断）的隔离边界。
 
 - **多平台统一防连坐底座**：Muse、Hark 与 Hey Momo 复用同一套独立 Session 分区、代理桥接、内置核心与 TUN 绕过、CDP 设备指纹与权限围栏。
 - **Muse 专属协同能力**：Orchestrator、群聊室、本地记忆与 MCP 仅服务于开启 `team` 模式的 Muse 账号；Hark 与 Hey Momo 始终运行在独立空间，不混入协作边界。
@@ -217,9 +219,10 @@ museisle/
 
 ---
 
-## 许可证
+## 许可证与致谢
 
-MIT
+- 许可证：[MIT License](./LICENSE)
+- 原项目致谢：本项目基于 [@Yu-jq](https://github.com/Yu-jq) 开源的 [Yu-jq/museisle](https://github.com/Yu-jq/museisle)（MIT）进行二次开发。
 
 ---
 
